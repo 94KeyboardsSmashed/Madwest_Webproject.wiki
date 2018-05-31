@@ -81,6 +81,7 @@ If you are having trouble thinking about what to write, have no fear, we already
    * FRR
    * LRR
    * PLAR
+   * Checklist Guide
    * Typography Standards
    * Nasa Requirements
    * Website Help
