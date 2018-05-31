@@ -87,3 +87,4 @@ If you are having trouble thinking about what to write, have no fear, we already
    * Project Ideas
    * Out Of Context Quotes
    * Past Awards
+   * Club Apparel
