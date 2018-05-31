@@ -47,6 +47,8 @@ If you are having trouble thinking about what to write, have no fear, we already
     * TTW Fin Mounting
     * Epoxy
     * Nosecone
+    * Openrocket Guide
+    * Rocksim Guide
 * Recovery
    * Calculations
       * Calculating Ejection Charge - Jefferie's Redundancy Scheme
@@ -82,15 +84,18 @@ If you are having trouble thinking about what to write, have no fear, we already
    * LRR
    * PLAR
    * Checklist Guide
+   * Verification Matrix Guide
    * Typography Standards
    * Nasa Requirements
    * Website Help
+   * How To Document Code
 * Programs
    * Tarc
    * Rockets For Schools
    * Student Launch
 * Misc
    * Project Ideas
+   * Fundraising Ideas
    * Out Of Context Quotes
    * Past Awards
    * Club Apparel
