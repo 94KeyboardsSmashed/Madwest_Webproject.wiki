@@ -12,6 +12,7 @@ If you are having trouble thinking about what to write, have no fear, we already
     * Project Lemur
     * Project Ra IV
     * Astrobotany
+    * etc, etc, etc
 * Places
     * Bong
     * Princeton
