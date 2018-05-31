@@ -7,3 +7,5 @@ Currently, the actual westrocketry.com website is under construction. However, w
 
 In order to help, simply sign up for a github account and start adding your knowledge to the pages of this wiki.
 
+Best,
+The West Rocketry Website Team
