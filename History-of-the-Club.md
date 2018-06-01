@@ -1,0 +1,15 @@
+# Beginnings
+The rocketry program was brought to Madison West High School in fall of 2003 by a freshman, Thomas Hanzlik. Shortly before he entered his freshman year, Tom learned about Team America Rocketry Challenge (TARC), a rocket contest designed for high school students. 
+
+TARC requires all teams to be supervised by their home high school and Tom found a willing adviser in his science teacher, a biology instructor Chris Hager. The recruiting flyers were posted and shortly after 10 students formed the very first Madison West High School Rocket Club. 
+
+The TARC project proved to be time, effort and money demanding. Two biggest problems were the often conflicting schedules of the club members and the ever-ugly Wisconsin winter and early spring weather that accounted for many cancelled test flights.  However the students solved these problems with great determination and by the beginning of February, they scored their first successful test flight complete with a fully functioning electronic payload.
+
+All the efforts eventually paid off and the first Madison West Rocketry team successfully qualified for the national TARC finals at the Great Meadow, VA in May 2004. 
+
+At the finals, the team improved their score with 11th best flight in the nation and the 22nd place overall. Even though they did not win any of the big prizes, placing in the top 25 teams earned them an invitation into preliminary round of the NASA Student Launch Initiative (SLI).
+
+Rocket science does not take a vacation and the MWHS Rocket Club Members met several time over the summer to work on their proposal for the NASA Student Launch Initiative (SLI). The proposal was approved in November 2004 and the MWHS SLI Team won the funding for their project *A Novel Method Approach to Finding Low Altitude Atmospheric Wind Patterns*.
+
+The successful appearance at the national finals was noted by other students at the Madison West High School and many new members joined the club for the 2004/2005 season. From there the club only grew into what it is today.
+
