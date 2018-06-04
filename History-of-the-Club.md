@@ -9,7 +9,11 @@ All the efforts eventually paid off and the first Madison West Rocketry team suc
 
 At the finals, the team improved their score with 11th best flight in the nation and the 22nd place overall. Even though they did not win any of the big prizes, placing in the top 25 teams earned them an invitation into preliminary round of the NASA Student Launch Initiative (SLI).
 
-Rocket science does not take a vacation and the MWHS Rocket Club Members met several time over the summer to work on their proposal for the NASA Student Launch Initiative (SLI). The proposal was approved in November 2004 and the MWHS SLI Team won the funding for their project *A Novel Method Approach to Finding Low Altitude Atmospheric Wind Patterns*.
+Rocket science does not take a vacation and the Rocket Club members met several time over the summer to work on their proposal for the NASA Student Launch Initiative (SLI). The proposal was approved in November 2004 and the first West Rocketry SLI Team won funding for their project *A Novel Method Approach to Finding Low Altitude Atmospheric Wind Patterns*.
 
-The successful appearance at the national finals was noted by other students at the Madison West High School and many new members joined the club for the 2004/2005 season. From there the club only grew into what it is today.
+The successful appearance at the national finals was noted by other students at the Madison West High School and many new members joined the club for the 2004/2005 season. From there the club only grew.
+
+During the 2006 season, the club ran two SLI teams that studied the plant science and infrared imaging using rockets.
+
+In 2007, the Madison West Rocket Club team won second place in TARC and  
 
