@@ -35,7 +35,7 @@ The 2009/2010 season involved two SLI studies on the effects of air pollution on
 In the 2010/2011 season, the SLI projects included *A Comprehensive Study of Healing of Bamboo Plants from Hypergravity Induced Damage* and *Effects of Gravitational Stress and Sunlight on the Behavior of Slime Molds* The team also continued to score within the top three in the R4S competition, starting an eight year streak of R4S placements that has yet to be broken as of 2018.
 
 ## 2011/2012 Season
-In the 2011/2012 the club made history by becoming the first organization to place first in TARC for a second time. As of 2018, no other team as obtained a similar standing in TARC. This generated a second invitation for the international fly off. The club also continued to run two SLI teams, one titled *Effects of Gravitational Forces and Flight Induced Vibrations on Diffusion in Liquids* and another one: *Transfer of Vibrations Inside a Rocket and Passive Vibration Dampening Techniques.* 
+In the 2011/2012 the club made history by becoming the first organization to place first in TARC for a second time. As of 2018, no other team as obtained a similar standing in TARC. This generated a second invitation for the international fly off. The club also continued to run two SLI teams, one titled *Effects of Gravitational Forces and Flight Induced Vibrations on Diffusion in Liquids* and another one titled: *Transfer of Vibrations Inside a Rocket and Passive Vibration Dampening Techniques.* 
 
 ## 2012/2013 Season 
 The 2012/2013 season saw a continuation of the usual club programs, with two SLI studies: *The Study of Sound in a Flight Induced Airflow* and *The Effects of Atmospheric Conditions on Sunlight Intensity.* The club also placed 5th in TARC.
