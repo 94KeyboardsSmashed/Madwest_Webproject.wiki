@@ -11,9 +11,16 @@ At the finals, the team improved their score with 11th best flight in the nation
 
 Rocket science does not take a vacation and the Rocket Club members met several time over the summer to work on their proposal for the NASA Student Launch Initiative (SLI). The proposal was approved in November 2004 and the first West Rocketry SLI Team won funding for their project *A Novel Method Approach to Finding Low Altitude Atmospheric Wind Patterns*.
 
-The successful appearance at the national finals was noted by other students at the Madison West High School and many new members joined the club for the 2004/2005 season. From there the club only grew.
+The successful appearance at the national finals was noted by other students at the Madison West High School and many new members joined the club for the 2004/2005 season. From there, the club only grew in terms of notoriety.
 
-During the 2006 season, the club ran two SLI teams that studied the plant science and infrared imaging using rockets.
+# The Mid 2000's
+The Madison West Rocketry Club continued its outstanding performance during the 2004/2005 season, the club achieved both 10th and 24th place in TARC allowing them to earn two invitations to SLI. This allowed them to run two SLI projects during the 2005/2006 season, one that studied plant science in rocketry and another one exploring infrared imaging using rockets. The plant science project, titled *The Effect of Gravitational Forces on Arabidopsis Thaliana Development* subsequently won the best payload award in the competition. 
 
-In 2007, the Madison West Rocket Club team won second place in TARC and  
+For the 2006/2007 season, the Madison West Rocket Club team won second place in TARC and continued to be accepted into the SLI program, running an experiment on the development of foam during low gravity of rocket flight and the studied the effects of rocket flight on the gene expressions in Arabidopsis Thaliana plants. The club also had a successful TARC season and scored second in the nation during the 2007 TARC competition.
+
+In the 2007/2008 season, the club ran an SLI project that analyzed the distribution of pollen at various altitudes. This study was notably cited by the renowned web-comic writer and author Randall Monroe in his What-If web series which seeks to give a serious and scientific answers to absurd hypothetical questions ([See Link [3]](https://what-if.xkcd.com/97/)). The club also continued to place in the top 25 in TARC, winning 16th overall in the nation.
+
+
+
+
 
