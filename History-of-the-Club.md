@@ -20,7 +20,11 @@ For the 2006/2007 season, the Madison West Rocket Club team won second place in 
 
 In the 2007/2008 season, the club ran an SLI project that analyzed the distribution of pollen at various altitudes. This study was notably cited by the renowned web-comic writer and author Randall Monroe in his What-If web series which seeks to give a serious and scientific answers to absurd hypothetical questions ([See Link [3]](https://what-if.xkcd.com/97/)). The club also continued to place in the top 25 in TARC, winning 16th overall in the nation.
 
+The 2008/2009 season saw the Madison West Rocket Club at the top of the TARC competition, scoring first in the nation and winning an invitation to the international fly off competition in England. Two SLI projects were also going on at the same time, one involving the analysis of airflow around a rocket and another one seeking to sample the air of high altitude areas for bacteria. 
 
+The 2009/2010 season involved two SLI studies on the effects of air pollution on the light intensity and the crystallization of sodium acetate under high acceleration. 2010 also marked the first time that the club attended a local competition named Rockets for Schools (R4S), which involved the construction of a rocket and the presentation of a thoughtful and original payload. The club scored in the top three in the competition.
+
+In the 2010 and 2011 season, 
 
 
 
