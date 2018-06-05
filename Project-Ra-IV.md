@@ -16,4 +16,4 @@ The payload was inspired by the total solar eclipse that occurred in the contine
 
 (Insert rocket drawing) The rocket was 65 in long, had a diameter of 4.0 in, and weighed 16.5 lbs. It had a stability margin of 4.4 calibers, and a thrust to weight ratio of 21.9. It flew on an AT K1103X motor. The main body was composed of fiberglass, the nosecone was 3D printed to accommodate the customizations, and the fins were 1/8 in carbon fiber.
 
-The team was composed mostly of Veteran SL members, with senior Ray Wendt acting as team leader. Also on the team were Riley Penegor, Grant Tucker, Jerrett Smith, Sean Chang, Reggie Cai, Joshua Beamesley, Michael Mello, Lucas Stanley, Zander Rossman, Ian (**FIND HIS LAST NAME OUT**), and Edwin Upham.
+The team was composed mostly of Veteran SL members, with senior Ray Wendt acting as team leader. Also on the team were Riley Penegor, Grant Tucker, Jerrett Smith, Sean Chang, Reggie Cai, Joshua Beamesley, Michael Mello, Lucas Stanley, Zander Rossman, Ian (**FIND HIS LAST NAME OUT, I want to say Shi**), and Edwin Upham.
